@@ -112,6 +112,6 @@ Snow depth affects ski flex, vibration, tracks and spray. Race times and saved r
 
 Built by [Hridya Agrawal](https://github.com/hridaya423) with Three.js, WebGPU and Blender. [Game design](docs/GAME.md) · [Art direction](docs/DESIGN.md) · [Asset credits and licences](docs/credits)
 
-Terrain includes modified IGN LiDAR HD and BD TOPO data under Licence Ouverte 2.0, elevation data © swisstopo, and ESA WorldCover 2021. The race track is *Alpenglow*, generated for this game with OpenAI Sound. See the [music credits](docs/credits/music.md).
+Terrain includes modified IGN LiDAR HD and BD TOPO data under Licence Ouverte 2.0, elevation data © swisstopo, and ESA WorldCover 2021. The race soundtrack is [*Firn Line*](https://suno.com/song/7a602a2a-a46f-4292-b725-efa5a8f5bb26), distributed with permission. See the [music credits](docs/credits/music.md).
 
 **[♡ Sponsor Hridya on GitHub](https://github.com/sponsors/hridaya423)** if you’d like to support more browser games and graphics experiments.

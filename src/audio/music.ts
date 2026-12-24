@@ -122,7 +122,7 @@ export class Music {
   }
 
   private play(part: Part, at: number, fade = FADE) {
-    const buffer = this.shots.get('alpenglow');
+    const buffer = this.shots.get('firn-line');
     if (!buffer) return;
     if (this.current) {
       if (at <= this.at) {

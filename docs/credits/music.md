@@ -4,7 +4,7 @@ The title uses strings, horn, piano and short unvoiced breaths. The finish uses 
 
 | File | Title | Author | Source | Licence |
 |---|---|---|---|---|
-| alpenglow | Alpenglow, 24 December 2026 | Generated for Thin Air with OpenAI Sound, seed 12401 | https://openai.com/policies/terms-of-use/ | OpenAI Terms of Use |
+| firn-line | Firn Line, 23 December 2026 | Made with Suno | https://suno.com/song/7a602a2a-a46f-4292-b725-efa5a8f5bb26 | Distributed with permission for Thin Air |
 | s1_bed | VocalSet, breath samples | Julia Wilkins, Prem Seetharaman, Alison Wahl and Bryan Pardo | https://zenodo.org/records/1193957 | CC BY 4.0 |
 | s1_bed, s1_felt, s2_bed, s5_cello | York Minster impulse response | OpenAIR, Audiolab, University of York, Damian T. Murphy | https://www.openair.hosted.york.ac.uk/?page_id=797 | CC BY 4.0 |
 | s1_bed, s2_bed | VS Chamber Orchestra Community Edition | Versilian Studios, Sam Gossner and Simon Dalzell | https://github.com/sgossner/VSCO-2-CE | CC0 1.0 |

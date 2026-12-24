@@ -24,11 +24,11 @@
    "channels": 2,
    "gain": 1.0
   },
-  "alpenglow": {
-   "file": "alpenglow.ogg",
+  "firn-line": {
+   "file": "firn-line.ogg",
    "channels": 2,
    "section": "race",
-   "samples": 3528000,
+   "samples": 3475809,
    "bpm": 170
   }
  }

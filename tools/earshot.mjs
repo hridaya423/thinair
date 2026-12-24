@@ -20,7 +20,7 @@ try {
   page.on('pageerror', e => console.error(e));
   page.on('response', r => { if (r.status() >= 400) console.error(r.status(), r.url()); });
   const song = flags.find(f => f.startsWith('--song='));
-  if (song) await page.route('**/audio/music/alpenglow.ogg', route => route.fulfill({ path: song.slice(7), contentType: 'audio/ogg' }));
+  if (song) await page.route('**/audio/music/firn-line.ogg', route => route.fulfill({ path: song.slice(7), contentType: 'audio/ogg' }));
   await page.goto('http://localhost:5231/audio/music/music.json');
   const data = [];
   await page.route('**/__earshot', route => {
