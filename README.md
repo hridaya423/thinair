@@ -4,7 +4,7 @@
 
 **Two skis. One wing. A mountain coming apart behind you.**
 
-[**Play in your browser ↗**](https://thinair.hridya.tech) &nbsp; · &nbsp; [First run](#first-run) &nbsp; · &nbsp; [Under the snow](#under-the-snow) &nbsp; · &nbsp; [♡ Sponsor Hridya](https://github.com/sponsors/hridaya423)
+[**Play in your browser**](https://thinair.hridya.tech) &nbsp; · &nbsp; [First run](#first-run) &nbsp; · &nbsp; [Under the snow](#under-the-snow) &nbsp; · &nbsp; [♡ Sponsor Hridya](https://github.com/sponsors/hridaya423)
 
 [![A speedrider takes off over the snow with the resort below](docs/screens/launch.jpg)](https://thinair.hridya.tech)
 
