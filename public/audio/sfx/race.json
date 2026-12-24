@@ -1,0 +1,595 @@
+{
+ "pole": {
+  "files": [
+   "pole_1.ogg",
+   "pole_2.ogg",
+   "pole_3.ogg",
+   "pole_4.ogg",
+   "pole_5.ogg",
+   "pole_6.ogg"
+  ],
+  "loop": false
+ },
+ "exhale": {
+  "files": [
+   "exhale_1.ogg",
+   "exhale_2.ogg",
+   "exhale_3.ogg",
+   "exhale_4.ogg",
+   "exhale_5.ogg"
+  ],
+  "loop": false
+ },
+ "twig": {
+  "files": [
+   "twig_1.ogg",
+   "twig_2.ogg",
+   "twig_3.ogg",
+   "twig_4.ogg",
+   "twig_5.ogg"
+  ],
+  "loop": false
+ },
+ "break": {
+  "files": [
+   "break_1.ogg",
+   "break_2.ogg",
+   "break_3.ogg",
+   "break_4.ogg",
+   "break_5.ogg",
+   "break_6.ogg"
+  ],
+  "loop": false
+ },
+ "slide": {
+  "files": [
+   "slide.ogg"
+  ],
+  "loop": true
+ },
+ "breath": {
+  "files": [
+   "breath_1.ogg"
+  ],
+  "loop": false
+ },
+ "frost": {
+  "files": [
+   "frost_1.ogg",
+   "frost_2.ogg",
+   "frost_3.ogg",
+   "frost_4.ogg"
+  ],
+  "loop": false
+ },
+ "bell_street": {
+  "files": [
+   "bell_street.ogg"
+  ],
+  "loop": false
+ },
+ "stream": {
+  "files": [
+   "stream.ogg"
+  ],
+  "loop": true
+ },
+ "rigging": {
+  "files": [
+   "rigging.ogg"
+  ],
+  "loop": true
+ },
+ "helmet": {
+  "files": [
+   "helmet.ogg"
+  ],
+  "loop": true
+ },
+ "blast": {
+  "files": [
+   "blast.ogg"
+  ],
+  "loop": true
+ },
+ "track": {
+  "files": [
+   "track.ogg"
+  ],
+  "loop": true
+ },
+ "rail": {
+  "files": [
+   "rail.ogg"
+  ],
+  "loop": true
+ },
+ "skid": {
+  "files": [
+   "skid.ogg"
+  ],
+  "loop": true
+ },
+ "village": {
+  "files": [
+   "village.ogg"
+  ],
+  "loop": true
+ },
+ "gondola": {
+  "files": [
+   "gondola.ogg"
+  ],
+  "loop": true
+ },
+ "pulley": {
+  "files": [
+   "pulley.ogg"
+  ],
+  "loop": true
+ },
+ "punch": {
+  "files": [
+   "punch_1.ogg",
+   "punch_2.ogg",
+   "punch_3.ogg",
+   "punch_4.ogg"
+  ],
+  "loop": false
+ },
+ "stamp": {
+  "files": [
+   "stamp_1.ogg",
+   "stamp_2.ogg",
+   "stamp_3.ogg",
+   "stamp_4.ogg"
+  ],
+  "loop": false
+ },
+ "slam": {
+  "files": [
+   "slam_1.ogg",
+   "slam_2.ogg",
+   "slam_3.ogg",
+   "slam_4.ogg"
+  ],
+  "loop": false
+ },
+ "tip": {
+  "files": [
+   "tip_1.ogg",
+   "tip_2.ogg",
+   "tip_3.ogg",
+   "tip_4.ogg"
+  ],
+  "loop": false
+ },
+ "catch": {
+  "files": [
+   "catch_1.ogg",
+   "catch_2.ogg",
+   "catch_3.ogg",
+   "catch_4.ogg"
+  ],
+  "loop": false
+ },
+ "sail": {
+  "files": [
+   "sail_1.ogg",
+   "sail_2.ogg",
+   "sail_3.ogg",
+   "sail_4.ogg"
+  ],
+  "loop": false
+ },
+ "splinter": {
+  "files": [
+   "splinter_1.ogg",
+   "splinter_2.ogg",
+   "splinter_3.ogg",
+   "splinter_4.ogg"
+  ],
+  "loop": false
+ },
+ "spray": {
+  "files": [
+   "spray_1.ogg",
+   "spray_2.ogg",
+   "spray_3.ogg",
+   "spray_4.ogg"
+  ],
+  "loop": false
+ },
+ "pow": {
+  "files": [
+   "pow_1.ogg",
+   "pow_2.ogg",
+   "pow_3.ogg",
+   "pow_4.ogg"
+  ],
+  "loop": false
+ },
+ "pulse": {
+  "files": [
+   "pulse_1.ogg"
+  ],
+  "loop": false
+ },
+ "strike": {
+  "files": [
+   "strike_1.ogg"
+  ],
+  "loop": false
+ },
+ "door": {
+  "files": [
+   "door_1.ogg"
+  ],
+  "loop": false
+ },
+ "tower": {
+  "files": [
+   "tower_1.ogg"
+  ],
+  "loop": false
+ },
+ "rub": {
+  "files": [
+   "rub_1.ogg",
+   "rub_2.ogg",
+   "rub_3.ogg",
+   "rub_4.ogg"
+  ],
+  "loop": false
+ },
+ "sleeve": {
+  "files": [
+   "sleeve_1.ogg",
+   "sleeve_2.ogg",
+   "sleeve_3.ogg",
+   "sleeve_4.ogg"
+  ],
+  "loop": false
+ },
+ "swing": {
+  "files": [
+   "swing_1.ogg",
+   "swing_2.ogg",
+   "swing_3.ogg",
+   "swing_4.ogg"
+  ],
+  "loop": false
+ },
+ "seat": {
+  "files": [
+   "seat_1.ogg",
+   "seat_2.ogg",
+   "seat_3.ogg",
+   "seat_4.ogg"
+  ],
+  "loop": false
+ },
+ "canopy": {
+  "files": [
+   "canopy_1.ogg",
+   "canopy_2.ogg",
+   "canopy_3.ogg",
+   "canopy_4.ogg"
+  ],
+  "loop": false
+ },
+ "steel": {
+  "files": [
+   "steel.ogg"
+  ],
+  "loop": true
+ },
+ "bite": {
+  "files": [
+   "bite_1.ogg",
+   "bite_2.ogg",
+   "bite_3.ogg",
+   "bite_4.ogg"
+  ],
+  "loop": false
+ },
+ "blade": {
+  "files": [
+   "blade_1.ogg",
+   "blade_2.ogg",
+   "blade_3.ogg",
+   "blade_4.ogg"
+  ],
+  "loop": false
+ },
+ "harness": {
+  "files": [
+   "harness_1.ogg",
+   "harness_2.ogg",
+   "harness_3.ogg",
+   "harness_4.ogg"
+  ],
+  "loop": false
+ },
+ "load": {
+  "files": [
+   "load_1.ogg",
+   "load_2.ogg",
+   "load_3.ogg",
+   "load_4.ogg"
+  ],
+  "loop": false
+ },
+ "grains": {
+  "files": [
+   "grains_1.ogg",
+   "grains_2.ogg",
+   "grains_3.ogg",
+   "grains_4.ogg",
+   "grains_5.ogg",
+   "grains_6.ogg",
+   "grains_7.ogg",
+   "grains_8.ogg"
+  ],
+  "loop": false
+ },
+ "grip": {
+  "files": [
+   "grip_1.ogg",
+   "grip_2.ogg",
+   "grip_3.ogg",
+   "grip_4.ogg",
+   "grip_5.ogg",
+   "grip_6.ogg",
+   "grip_7.ogg",
+   "grip_8.ogg",
+   "grip_9.ogg",
+   "grip_10.ogg"
+  ],
+  "loop": false
+ },
+ "plank": {
+  "files": [
+   "plank.ogg"
+  ],
+  "loop": true
+ },
+ "notch": {
+  "files": [
+   "notch_1.ogg",
+   "notch_2.ogg",
+   "notch_3.ogg",
+   "notch_4.ogg",
+   "notch_5.ogg"
+  ],
+  "loop": false
+ },
+ "plume": {
+  "files": [
+   "plume.ogg"
+  ],
+  "loop": true
+ },
+ "track80": {
+  "files": [
+   "track80.ogg"
+  ],
+  "loop": true
+ },
+ "rail80": {
+  "files": [
+   "rail80.ogg"
+  ],
+  "loop": true
+ },
+ "ski_powder80": {
+  "files": [
+   "ski_powder80.ogg"
+  ],
+  "loop": true
+ },
+ "plume80": {
+  "files": [
+   "plume80.ogg"
+  ],
+  "loop": true
+ },
+ "ice_glide80": {
+  "files": [
+   "ice_glide80.ogg"
+  ],
+  "loop": true
+ },
+ "steel80": {
+  "files": [
+   "steel80.ogg"
+  ],
+  "loop": true
+ },
+ "stream100": {
+  "files": [
+   "stream100.ogg"
+  ],
+  "loop": true
+ },
+ "track120": {
+  "files": [
+   "track120.ogg"
+  ],
+  "loop": true
+ },
+ "rail120": {
+  "files": [
+   "rail120.ogg"
+  ],
+  "loop": true
+ },
+ "ski_powder120": {
+  "files": [
+   "ski_powder120.ogg"
+  ],
+  "loop": true
+ },
+ "plume120": {
+  "files": [
+   "plume120.ogg"
+  ],
+  "loop": true
+ },
+ "ice_glide120": {
+  "files": [
+   "ice_glide120.ogg"
+  ],
+  "loop": true
+ },
+ "steel120": {
+  "files": [
+   "steel120.ogg"
+  ],
+  "loop": true
+ },
+ "stream160": {
+  "files": [
+   "stream160.ogg"
+  ],
+  "loop": true
+ },
+ "track160": {
+  "files": [
+   "track160.ogg"
+  ],
+  "loop": true
+ },
+ "rail160": {
+  "files": [
+   "rail160.ogg"
+  ],
+  "loop": true
+ },
+ "ski_powder160": {
+  "files": [
+   "ski_powder160.ogg"
+  ],
+  "loop": true
+ },
+ "plume160": {
+  "files": [
+   "plume160.ogg"
+  ],
+  "loop": true
+ },
+ "ice_glide160": {
+  "files": [
+   "ice_glide160.ogg"
+  ],
+  "loop": true
+ },
+ "steel160": {
+  "files": [
+   "steel160.ogg"
+  ],
+  "loop": true
+ },
+ "inflate": {
+  "files": [
+   "inflate.ogg"
+  ],
+  "loop": false
+ },
+ "taut": {
+  "files": [
+   "taut.ogg"
+  ],
+  "loop": false
+ },
+ "luff": {
+  "files": [
+   "luff.ogg"
+  ],
+  "loop": false
+ },
+ "fold": {
+  "files": [
+   "fold.ogg"
+  ],
+  "loop": false
+ },
+ "settle": {
+  "files": [
+   "settle.ogg"
+  ],
+  "loop": false
+ },
+ "sink": {
+  "files": [
+   "sink.ogg"
+  ],
+  "loop": false
+ },
+ "fracture": {
+  "files": [
+   "fracture.ogg"
+  ],
+  "loop": false
+ },
+ "approach": {
+  "files": [
+   "approach.ogg"
+  ],
+  "loop": false
+ },
+ "torrent": {
+  "files": [
+   "torrent.ogg"
+  ],
+  "loop": false
+ },
+ "overtake": {
+  "files": [
+   "overtake.ogg"
+  ],
+  "loop": false
+ },
+ "wingpass": {
+  "files": [
+   "wingpass.ogg"
+  ],
+  "loop": false
+ },
+ "rime": {
+  "files": [
+   "rime.ogg"
+  ],
+  "loop": false
+ },
+ "wipe": {
+  "files": [
+   "wipe.ogg"
+  ],
+  "loop": false
+ },
+ "detent": {
+  "files": [
+   "detent.ogg"
+  ],
+  "loop": false
+ },
+ "hut": {
+  "files": [
+   "hut.ogg"
+  ],
+  "loop": true
+ },
+ "street": {
+  "files": [
+   "street.ogg"
+  ],
+  "loop": true
+ },
+ "shore": {
+  "files": [
+   "shore.ogg"
+  ],
+  "loop": true
+ }
+}

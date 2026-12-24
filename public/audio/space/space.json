@@ -1,0 +1,56 @@
+[
+  {
+    "name": "start",
+    "from": 1868,
+    "gain": 0.0006558,
+    "seconds": 0.17
+  },
+  {
+    "name": "slope",
+    "from": 2010,
+    "gain": 0.02373,
+    "seconds": 0.48
+  },
+  {
+    "name": "tunnel",
+    "from": 2436,
+    "gain": 0.1776,
+    "seconds": 0.75
+  },
+  {
+    "name": "houses",
+    "from": 2504,
+    "gain": 0.0148,
+    "seconds": 0.55
+  },
+  {
+    "name": "street",
+    "from": 2890,
+    "gain": 0.003229,
+    "seconds": 0.77
+  },
+  {
+    "name": "bridge",
+    "from": 3205,
+    "gain": 0.02025,
+    "seconds": 0.52
+  },
+  {
+    "name": "rim",
+    "from": 3400,
+    "gain": 0.001088,
+    "seconds": 1.6
+  },
+  {
+    "name": "forest",
+    "from": 3850,
+    "gain": 0.003298,
+    "seconds": 0.61
+  },
+  {
+    "name": "finish",
+    "from": 4330,
+    "gain": 0.002816,
+    "seconds": 0.51
+  }
+]

@@ -1,0 +1,35 @@
+{
+ "stems": {
+  "s1_bed": {
+   "file": "s1_bed.ogg",
+   "section": "I",
+   "channels": 2,
+   "gain": 1.0
+  },
+  "s1_felt": {
+   "file": "s1_felt.ogg",
+   "section": "I",
+   "channels": 2,
+   "gain": 1.0
+  },
+  "s2_bed": {
+   "file": "s2_bed.ogg",
+   "section": "II",
+   "channels": 2,
+   "gain": 1.0
+  },
+  "s5_cello": {
+   "file": "s5_cello.ogg",
+   "section": "V",
+   "channels": 2,
+   "gain": 1.0
+  },
+  "alpenglow": {
+   "file": "alpenglow.ogg",
+   "channels": 2,
+   "section": "race",
+   "samples": 3528000,
+   "bpm": 170
+  }
+ }
+}

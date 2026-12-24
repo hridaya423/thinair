@@ -1,0 +1,285 @@
+{
+ "wind_low": {
+  "files": [
+   "wind_low.ogg"
+  ],
+  "loop": true,
+  "channels": 2,
+  "lufs": -23.1,
+  "duration": 35.35,
+  "note": "deep mountain wind body"
+ },
+ "fabric_flutter": {
+  "files": [
+   "fabric_flutter.ogg"
+  ],
+  "loop": true,
+  "channels": 1,
+  "lufs": -23.0,
+  "duration": 23.35,
+  "note": "wing fabric in fast air"
+ },
+ "ski_powder": {
+  "files": [
+   "ski_powder.ogg"
+  ],
+  "loop": true
+ },
+ "ski_wood": {
+  "files": [
+   "ski_wood.ogg"
+  ],
+  "loop": true,
+  "channels": 1,
+  "lufs": -23.2,
+  "duration": 23.35,
+  "note": "skis sliding on boards and shingles"
+ },
+ "ice_glide": {
+  "files": [
+   "ice_glide.ogg"
+  ],
+  "loop": true
+ },
+ "forest_night": {
+  "files": [
+   "forest_night.ogg"
+  ],
+  "loop": true,
+  "channels": 2,
+  "lufs": -23.1,
+  "duration": 37.35,
+  "note": "cold quiet winter forest, a light wind in bare trees"
+ },
+ "tunnel_air": {
+  "files": [
+   "tunnel_air.ogg"
+  ],
+  "loop": true
+ },
+ "cloud_hush": {
+  "files": [
+   "cloud_hush.ogg"
+  ],
+  "loop": true,
+  "channels": 2,
+  "lufs": -23.1,
+  "duration": 27.35,
+  "note": "almost nothing: soft close air"
+ },
+ "wing_snap": {
+  "files": [
+   "wing_snap_1.ogg",
+   "wing_snap_2.ogg",
+   "wing_snap_3.ogg",
+   "wing_snap_4.ogg",
+   "wing_snap_5.ogg"
+  ],
+  "loop": false,
+  "channels": 1,
+  "lufs": -17.1,
+  "duration": 0.934,
+  "note": "fabric snapping open under load"
+ },
+ "wing_collapse": {
+  "files": [
+   "wing_collapse_1.ogg",
+   "wing_collapse_2.ogg",
+   "wing_collapse_3.ogg",
+   "wing_collapse_4.ogg"
+  ],
+  "loop": false,
+  "channels": 1,
+  "lufs": -17.1,
+  "duration": 2.003,
+  "note": "fabric folding and crumpling"
+ },
+ "roll_air": {
+  "files": [
+   "roll_air_1.ogg",
+   "roll_air_2.ogg",
+   "roll_air_3.ogg",
+   "roll_air_4.ogg",
+   "roll_air_5.ogg"
+  ],
+  "loop": false,
+  "channels": 1,
+  "lufs": -20.1,
+  "duration": 1.551,
+  "note": "body and fabric turning over"
+ },
+ "branch_brush": {
+  "files": [
+   "branch_brush_1.ogg",
+   "branch_brush_2.ogg"
+  ],
+  "loop": false,
+  "channels": 1,
+  "lufs": -22.1,
+  "duration": 1.837,
+  "note": "soft snow dropping from a branch"
+ },
+ "cable_catch": {
+  "files": [
+   "cable_catch_1.ogg",
+   "cable_catch_2.ogg",
+   "cable_catch_3.ogg",
+   "cable_catch_4.ogg"
+  ],
+  "loop": false,
+  "channels": 1,
+  "lufs": -18.5,
+  "duration": 0.79,
+  "note": "metal clacking onto the cable"
+ },
+ "wall_touch": {
+  "files": [
+   "wall_touch_1.ogg",
+   "wall_touch_2.ogg",
+   "wall_touch_3.ogg"
+  ],
+  "loop": false,
+  "channels": 1,
+  "lufs": -19.2,
+  "duration": 0.893,
+  "note": "ski knocking and scraping timber"
+ },
+ "window_wake": {
+  "files": [
+   "window_wake_1.ogg",
+   "window_wake_2.ogg",
+   "window_wake_3.ogg"
+  ],
+  "loop": false,
+  "channels": 1,
+  "lufs": -24.4,
+  "duration": 0.692,
+  "note": "tiny lamp switch with a glass ting"
+ },
+ "lamp_wake": {
+  "files": [
+   "lamp_wake_1.ogg",
+   "lamp_wake_2.ogg",
+   "lamp_wake_3.ogg",
+   "lamp_wake_4.ogg"
+  ],
+  "loop": false,
+  "channels": 1,
+  "lufs": -21.0,
+  "duration": 2.348,
+  "note": "a lantern catching with a soft breath of flame"
+ },
+ "chair_wake": {
+  "files": [
+   "chair_wake_1.ogg",
+   "chair_wake_2.ogg",
+   "chair_wake_3.ogg"
+  ],
+  "loop": false,
+  "channels": 1,
+  "lufs": -20.1,
+  "duration": 3.507,
+  "note": "relay click, then the lift motor taking up"
+ },
+ "bell_toll": {
+  "files": [
+   "bell_toll_1.ogg",
+   "bell_toll_2.ogg",
+   "bell_toll_3.ogg"
+  ],
+  "loop": false,
+  "channels": 2,
+  "lufs": -16.0,
+  "duration": 11.5,
+  "note": "one stroke of one church bell; _1 near, _2 across the village, _3 up the valley"
+ },
+ "crash_snow": {
+  "files": [
+   "crash_snow_1.ogg",
+   "crash_snow_2.ogg",
+   "crash_snow_3.ogg",
+   "crash_snow_4.ogg"
+  ],
+  "loop": false,
+  "channels": 1,
+  "lufs": -15.4,
+  "duration": 3.085,
+  "note": "a tumble into deep snow"
+ },
+ "ice_crack": {
+  "files": [
+   "ice_crack_1.ogg",
+   "ice_crack_2.ogg",
+   "ice_crack_3.ogg"
+  ],
+  "loop": false,
+  "channels": 2,
+  "lufs": -17.1,
+  "duration": 5.217,
+  "note": "lake ice booming and ringing"
+ },
+ "chough": {
+  "files": [
+   "chough_1.ogg",
+   "chough_2.ogg",
+   "chough_3.ogg",
+   "chough_4.ogg",
+   "chough_5.ogg"
+  ],
+  "loop": false,
+  "channels": 1,
+  "lufs": -22.3,
+  "duration": 1.611,
+  "note": "alpine choughs calling"
+ },
+ "ui_move": {
+  "files": [
+   "ui_move_1.ogg",
+   "ui_move_2.ogg",
+   "ui_move_3.ogg",
+   "ui_move_4.ogg",
+   "ui_move_5.ogg"
+  ],
+  "loop": false,
+  "channels": 1,
+  "lufs": -25.8,
+  "duration": 0.172,
+  "note": "tiny wooden tick"
+ },
+ "ui_select": {
+  "files": [
+   "ui_select_1.ogg",
+   "ui_select_2.ogg",
+   "ui_select_3.ogg"
+  ],
+  "loop": false,
+  "channels": 1,
+  "lufs": -24.1,
+  "duration": 0.203,
+  "note": "small warm wooden click"
+ },
+ "ui_back": {
+  "files": [
+   "ui_back_1.ogg",
+   "ui_back_2.ogg",
+   "ui_back_3.ogg"
+  ],
+  "loop": false,
+  "channels": 1,
+  "lufs": -25.3,
+  "duration": 0.607,
+  "note": "paper and card"
+ },
+ "heartbeat": {
+  "files": [
+   "heartbeat_1.ogg",
+   "heartbeat_2.ogg",
+   "heartbeat_3.ogg"
+  ],
+  "loop": false,
+  "channels": 1,
+  "lufs": -22.0,
+  "duration": 0.865,
+  "note": "one soft low double beat"
+ }
+}

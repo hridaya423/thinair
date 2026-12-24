@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#121618" />
+    <link rel="preload" as="image" type="image/webp" href="/front/opening.webp" media="(aspect-ratio > 13/10)" />
+    <link rel="preload" as="image" type="image/webp" href="/front/tall.webp" media="(aspect-ratio <= 13/10)" />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/thinair-regular.woff2" />
+    <style>
+      body { margin:0; background:#121618 }
+      #overture { position:fixed; inset:0; z-index:2; background:#121618; overflow:hidden; user-select:none; color:#fff }
+      #overture.open { z-index:auto }
+      #overture[hidden] { display:none }
+      #overture canvas { position:absolute; inset:0; width:100%; height:100% }
+      #overture img { position:absolute; left:50%; top:50%; translate:-50% -50%; width:max(100vw,min(200vw,355.556vh)); height:max(100vh,min(77.344vw,137.5vh)); object-fit:cover; transition:opacity .27s }
+      #overture section { position:absolute; inset:0; background:linear-gradient(transparent 70%,#07101a96); transition:opacity .38s }
+      @media (aspect-ratio <= 13/10) {
+        #overture img { width:100%; height:100% }
+        #overture section { background:linear-gradient(transparent 66%,#07101aec 100%) }
+      }
+      #overture.seen img { opacity:0 }
+      #overture.open section { opacity:0; pointer-events:none }
+      #overture p { position:absolute; margin:0; bottom:max(6.2vh,env(safe-area-inset-bottom)); left:50%; translate:-50% 0; width:min(75vw,16em); display:flex; justify-content:space-between; align-items:baseline; font:400 clamp(16px,min(2.5vh,5.4vw),30px)/1.2 'Thin Air', sans-serif; letter-spacing:.035em; text-shadow:0 1px 4px #07101a }
+      #overture p::before, #overture p::after { position:absolute; content:''; bottom:-.6em; width:100%; height:2px; background:#ffffff4d }
+      #overture p::after { background:#fff1cc; transform-origin:left; transform:scaleX(var(--loaded,0)); box-shadow:0 0 6px #ffba5244; transition:transform .32s }
+      @media (prefers-reduced-motion:reduce) { #overture p::after, #overture img, #overture section { transition:none } }
+    </style>
+    <title>Thin Air ? Alpine speedriding</title>
+    <meta name="description" content="Race from the start hut to the frozen lake on skis and a speed wing. Play Thin Air in your browser with WebGPU." />
+    <meta property="og:title" content="Thin Air" />
+    <meta property="og:description" content="Skim the rooftops of Avoriaz. Outrun the avalanche. Race your own ghost." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://thinair.hridya.tech/" />
+    <meta property="og:image" content="https://thinair.hridya.tech/social.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230b1216'/><path d='M3 21C9 9 23 9 29 21C22 15 10 15 3 21Z' fill='%23b93318'/></svg>" />
+  </head>
+  <body>
+    <canvas id="view"></canvas>
+    <div id="overture" role="progressbar" aria-label="Thin Air, loading the mountain" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+      <picture>
+        <source media="(aspect-ratio <= 13/10)" srcset="/front/tall.webp" />
+        <img alt="" fetchpriority="high" src="/front/opening.webp" />
+      </picture>
+      <section aria-hidden="true"><p>Loading the mountain <output>0%</output></p></section>
+    </div>
+    <div id="ui"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

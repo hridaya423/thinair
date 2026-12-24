@@ -1,0 +1,8 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "thinair",
+  "compatibility_date": "2026-06-01",
+  "workers_dev": false,
+  "routes": [{ "pattern": "thinair.hridya.tech", "custom_domain": true }],
+  "assets": { "directory": "./dist" }
+}

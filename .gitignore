@@ -1,0 +1,16 @@
+node_modules
+dist
+.cache
+*.blend1
+__pycache__
+.wrangler
+.env
+.env.*
+.dev.vars*
+.ruff_cache/
+*.pyc
+docs/review/
+docs/briefs/
+progress.md
+public/audio/music/firn-line.ogg
+docs/BRIEF.md

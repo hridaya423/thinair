@@ -1,0 +1,50 @@
+"""Review cameras in glTF space. The player approaches from +Z unless the view says otherwise."""
+
+VIEWS = {
+    "tunnel": {
+        "approach": {"pos": (-4.0, 4.5, 30), "target": (0, 4.2, -4), "fov": 62},
+        "mouth": {"pos": (2.2, 2.6, 11.5), "target": (-0.4, 4.2, -6), "fov": 82},
+        "side": {"pos": (44, 17, 10), "target": (0, 3, -30), "fov": 60},
+        "over": {"pos": (-30, 24, 24), "target": (0, 4, -28), "fov": 60},
+        "inside_south": {"pos": (1.6, 2.4, -3.5), "target": (-0.7, 3.0, -30), "fov": 95, "interior": True, "exposure": 0.6},
+        "inside_north": {"pos": (-1.4, 2.4, -60.5), "target": (0.6, 3.0, -34), "fov": 95, "interior": True, "exposure": 0.6},
+        "mural": {"pos": (3.6, 3.0, -16), "target": (-5.0, 3.0, -26), "fov": 80, "interior": True, "exposure": 1.3},
+        "mural_wide": {"pos": (4.6, 3.6, -31), "target": (-5.4, 2.8, -31.01), "fov": 105, "interior": True, "exposure": 1.4},
+        "windows": {"pos": (-3.0, 3.0, -17), "target": (5.5, 3.0, -30), "fov": 78, "interior": True, "exposure": 0.5},
+        "portal_close": {"pos": (-9.5, 4.0, 10), "target": (-5.0, 5.2, 0), "fov": 60},
+        "gallery_close": {"pos": (15, 4.0, -15), "target": (6.5, 3.6, -26), "fov": 68},
+    },
+    "chapel": {
+        "approach": {"pos": (-34, 13, 6), "target": (0, 9, -8), "fov": 65},
+        "front": {"pos": (-13, 4.0, 22), "target": (0, 8, -5), "fov": 68},
+        "flythrough": {"pos": (-15, 14.6, -12.1), "target": (0, 14.6, -12.1), "fov": 72},
+        "bell": {"pos": (-5.6, 14.2, -10.0), "target": (0, 16.2, -12.3), "fov": 62},
+        "back": {"pos": (22, 7, -28), "target": (0, 7.5, -7), "fov": 62},
+        "close": {"pos": (-11, 3.2, 6), "target": (-2, 3.6, 1), "fov": 65},
+        "silhouette": {"pos": (48, 3, 4), "target": (0, 10, -6), "fov": 48},
+    },
+    "footbridge": {
+        "approach": {"pos": (-4.5, 3.5, 30), "target": (0, 8.0, 0), "fov": 66},
+        "over": {"pos": (-13, 17, 16), "target": (0, 9.5, 0), "fov": 66},
+        "under": {"pos": (1.5, 2.6, 11), "target": (-1.5, 9.0, -2), "fov": 85},
+        "along": {"pos": (-15.5, 12.0, 4.5), "target": (-1, 10.4, 0), "fov": 60},
+        "inside": {"pos": (-9.6, 11.1, 0.25), "target": (4, 10.6, -0.1), "fov": 80, "exposure": 0.8},
+        "close": {"pos": (-3.0, 10.8, 5.0), "target": (1.0, 10.4, 0), "fov": 62},
+    },
+    "refuge": {
+        "approach": {"pos": (-8, 3.6, -15), "target": (-0.5, 2.2, 0), "fov": 60, "exposure": 0.7},
+        "door": {"pos": (-1.6, 1.8, -7.2), "target": (0.2, 1.7, 0), "fov": 68, "exposure": 1.3},
+        "side": {"pos": (-13, 3.0, 3.5), "target": (-1, 2.0, 0), "fov": 55},
+        "back": {"pos": (9, 5.5, 11), "target": (0, 2.0, 0), "fov": 55},
+        "cross": {"pos": (-8.2, 2.6, -4.6), "target": (-4.6, 2.6, -0.6), "fov": 55},
+        "silhouette": {"pos": (3, 0.6, -19), "target": (-1, 3.0, 0), "fov": 45},
+    },
+    "cable_station": {
+        "approach": {"pos": (-11, 8.5, -36), "target": (0, 5.0, 0), "fov": 60, "exposure": 0.8},
+        "bay": {"pos": (1.5, 5.4, -17), "target": (-0.5, 5.6, 0), "fov": 68, "exposure": 1.3},
+        "corner": {"pos": (23, 12, -20), "target": (0, 4.5, 0), "fov": 55, "exposure": 0.8},
+        "back": {"pos": (-25, 10, 22), "target": (0, 4.5, 0), "fov": 55},
+        "close": {"pos": (-13, 8.2, -11.5), "target": (-4, 6.6, -5), "fov": 60, "exposure": 0.6},
+        "silhouette": {"pos": (8, -5, -40), "target": (0, 5, 0), "fov": 50},
+    },
+}
